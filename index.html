@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ristorante Avanti | Feine italienische Küche & Digitale Reservierung</title>
+    <meta name="description" content="Erleben Sie feinste authentische italienische Küche im Ristorante Avanti. Reservieren Sie Ihren Tisch digital ohne Wartezeit und genießen Sie erlesene Spezialitäten.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo">
+                <span class="logo-text">AVANTI</span>
+                <span class="logo-subtext">RISTORANTE</span>
+            </a>
+            
+            <button class="mobile-nav-toggle" aria-label="Navigation umschalten" id="mobileNavToggle">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul>
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#menu" class="nav-link">Speisekarte</a></li>
+                    <li><a href="#galerie" class="nav-link">Galerie</a></li>
+                    <li><a href="#reservieren" class="nav-link">Reservieren</a></li>
+                    <li><a href="#reservieren" class="btn btn-outline btn-header">Tisch buchen</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-bg-overlay"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-subtitle">Tradition trifft Moderne</span>
+                <h1 class="hero-title">Authentische italienische Küche – <span class="highlight-gold">digital reserviert.</span></h1>
+                <p class="hero-desc">Erleben Sie Genuss ohne Wartezeit. Inmitten eines edlen Ambientes servieren wir Ihnen handwerklich meisterhafte Pasta, erlesene Weine und feinste Dolci.</p>
+                <div class="hero-actions">
+                    <a href="#reservieren" class="btn btn-primary">Jetzt reservieren</a>
+                    <a href="#menu" class="btn btn-secondary">Speisekarte ansehen</a>
+                </div>
+            </div>
+            
+            <div class="hero-scroll-indicator">
+                <span class="scroll-text">Scrollen</span>
+                <div class="scroll-line"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Info Banner / Feature Section -->
+    <section class="info-section">
+        <div class="container">
+            <div class="info-grid">
+                <div class="info-card">
+                    <div class="info-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+                    </div>
+                    <h3>Öffnungszeiten</h3>
+                    <p>Di - So: 12:00 - 15:00 & 18:00 - 23:00</p>
+                    <span class="info-sub">Montags Ruhetag</span>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="12" r="3"/></svg>
+                    </div>
+                    <h3>Adresse</h3>
+                    <p>Via d'Oro 42, 80333 München</p>
+                    <span class="info-sub">Anfahrt & Parkplätze am Haus</span>
+                </div>
+                <div class="info-card">
+                    <div class="info-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                    </div>
+                    <h3>Kontakt</h3>
+                    <p>+49 (0) 89 123 456 78</p>
+                    <span class="info-sub">ciao@ristorante-avanti.de</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Snapshot Section -->
+    <section id="menu" class="menu-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Kulinarische Highlights</span>
+                <h2 class="section-title">Auszug aus unserer Speisekarte</h2>
+                <div class="gold-divider"></div>
+                <p class="section-desc">Lassen Sie sich von unseren Spezialitäten des Hauses verführen. Jedes Gericht wird mit original italienischen Zutaten und höchster Sorgfalt zubereitet.</p>
+            </div>
+            
+            <div class="menu-grid">
+                <!-- Dish 1 -->
+                <div class="menu-card" data-dish="tartufo">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1645112411341-6c4fd023714a?auto=format&fit=crop&q=80&w=800" alt="Tagliatelle al Tartufo" class="menu-img">
+                        <div class="menu-badge">Beliebt</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 class="dish-title">Tagliatelle al Tartufo</h3>
+                            <span class="dish-price">24,50 €</span>
+                        </div>
+                        <p class="dish-desc">Hausgemachte Tagliatelle in einer cremigen Trüffel-Butter-Emulsion, verfeinert mit frisch gehobeltem schwarzem Sommer-Trüffel aus dem Piemont und gereiftem Parmigiano Reggiano.</p>
+                        <div class="dish-footer">
+                            <span class="allergen-info">A, G, H</span>
+                            <button class="btn btn-text btn-add-chat" data-prompt="Erzähl mir mehr über das Tagliatelle al Tartufo">Fragen zum Gericht <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 2 -->
+                <div class="menu-card" data-dish="filetto">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&q=80&w=800" alt="Filetto di Manzo" class="menu-img">
+                        <div class="menu-badge">Premium</div>
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 class="dish-title">Filetto di Manzo con Barolo</h3>
+                            <span class="dish-price">38,00 €</span>
+                        </div>
+                        <p class="dish-desc">Zartes Rinderfilet vom irischen Weiderind (ca. 220g) an einer samtigen Reduktion aus vollmundigem Barolo-Wein, serviert mit glasierten Fingermöhren und cremigem Rosmarin-Kartoffelpüree.</p>
+                        <div class="dish-footer">
+                            <span class="allergen-info">G, L, O</span>
+                            <button class="btn btn-text btn-add-chat" data-prompt="Welcher Wein passt zum Filetto di Manzo?">Passender Wein? <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dish 3 -->
+                <div class="menu-card" data-dish="pannacotta">
+                    <div class="menu-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&q=80&w=800" alt="Panna Cotta allo Zafferano" class="menu-img">
+                    </div>
+                    <div class="menu-card-content">
+                        <div class="menu-card-header">
+                            <h3 class="dish-title">Panna Cotta allo Zafferano</h3>
+                            <span class="dish-price">12,50 €</span>
+                        </div>
+                        <p class="dish-desc">Dessert-Klassiker mit einer feinen Safran-Note kreiert, serviert auf einem Bett aus Waldbeer-Coulis und dekoriert mit hauchzartem, essbarem Blattgoldstaub und frischer Minze.</p>
+                        <div class="dish-footer">
+                            <span class="allergen-info">G</span>
+                            <button class="btn btn-text btn-add-chat" data-prompt="Gibt es das Panna Cotta auch vegan?">Vegane Option? <svg viewBox="0 0 24 24" width="16" height="16" stroke="currentColor" stroke-width="2" fill="none"><path d="M5 12h14M12 5l7 7-7 7"/></svg></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="menu-footer">
+                <p>Haben Sie Allergien oder besondere Ernährungswünsche? Unser Team berät Sie gerne.</p>
+                <a href="#reservieren" class="btn btn-outline">Tisch reservieren & Genießen</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="galerie" class="gallery-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Impressionen</span>
+                <h2 class="section-title">Das Ambiente des Genusses</h2>
+                <div class="gold-divider"></div>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item size-large">
+                    <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&q=80&w=1200" alt="Restaurant Interior" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Elegantes Interieur</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&q=80&w=800" alt="Plating Pasta" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Frische Zubereitung</h3>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&q=80&w=800" alt="Wine Selection" class="gallery-img">
+                    <div class="gallery-overlay">
+                        <h3>Wein-Auswahl</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form Section -->
+    <section id="reservieren" class="reservation-section">
+        <div class="container">
+            <div class="reservation-wrapper">
+                <div class="reservation-info">
+                    <span class="section-subtitle">Exklusiv & Komfortabel</span>
+                    <h2 class="section-title">Sichern Sie sich Ihren Tisch</h2>
+                    <p class="res-intro">Nutzen Sie unser Echtzeit-Reservierungssystem. Wählen Sie Datum, Uhrzeit und Personenzahl. Sie erhalten sofort Ihre Bestätigung.</p>
+                    
+                    <div class="benefits-list">
+                        <div class="benefit-item">
+                            <div class="benefit-dot"></div>
+                            <span>Direkte Bestätigung per SMS & E-Mail</span>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-dot"></div>
+                            <span>Tische bis zu 3 Monate im Voraus buchen</span>
+                        </div>
+                        <div class="benefit-item">
+                            <div class="benefit-dot"></div>
+                            <span>Sonderwünsche direkt digital übermitteln</span>
+                        </div>
+                    </div>
+                    
+                    <div class="res-helper-box">
+                        <p><strong>Bevorzugen Sie eine persönliche Beratung?</strong> Letztendlich hilft Ihnen auch unser digitaler KI-Assistent rechts unten weiter!</p>
+                    </div>
+                </div>
+                
+                <div class="reservation-form-container">
+                    <form id="reservationForm" class="reservation-form">
+                        <h3 class="form-title">Tisch reservieren</h3>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="resName">Vollständiger Name</label>
+                                <input type="text" id="resName" required placeholder="z.B. Mario Rossi">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row split">
+                            <div class="form-group">
+                                <label for="resEmail">E-Mail Adresse</label>
+                                <input type="email" id="resEmail" required placeholder="beispiel@mail.de">
+                            </div>
+                            <div class="form-group">
+                                <label for="resPhone">Telefonnummer</label>
+                                <input type="tel" id="resPhone" required placeholder="+49 170 1234567">
+                            </div>
+                        </div>
+                        
+                        <div class="form-row split-three">
+                            <div class="form-group">
+                                <label for="resGuests">Gäste</label>
+                                <select id="resGuests" required>
+                                    <option value="1">1 Person</option>
+                                    <option value="2" selected>2 Personen</option>
+                                    <option value="3">3 Personen</option>
+                                    <option value="4">4 Personen</option>
+                                    <option value="5">5 Personen</option>
+                                    <option value="6">6 Personen</option>
+                                    <option value="7">7+ Personen</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label for="resDate">Datum</label>
+                                <input type="date" id="resDate" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="resTime">Uhrzeit</label>
+                                <select id="resTime" required>
+                                    <option value="12:00">12:00 Uhr</option>
+                                    <option value="12:30">12:30 Uhr</option>
+                                    <option value="13:00">13:00 Uhr</option>
+                                    <option value="18:00" selected>18:00 Uhr</option>
+                                    <option value="18:30">18:30 Uhr</option>
+                                    <option value="19:00">19:00 Uhr</option>
+                                    <option value="19:30">19:30 Uhr</option>
+                                    <option value="20:00">20:00 Uhr</option>
+                                    <option value="20:30">20:30 Uhr</option>
+                                    <option value="21:00">21:00 Uhr</option>
+                                </select>
+                            </div>
+                        </div>
+                        
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="resNotes">Besondere Wünsche (optional)</label>
+                                <textarea id="resNotes" rows="3" placeholder="Allergien, Hund, Geburtstag, Fensterplatz..."></textarea>
+                            </div>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-block">Reservierung abschließen</button>
+                    </form>
+                    
+                    <!-- Success message, initially hidden -->
+                    <div id="reservationSuccess" class="reservation-success hidden">
+                        <div class="success-icon-wrapper">
+                            <svg viewBox="0 0 24 24" width="48" height="48" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                        </div>
+                        <h3>Mille Grazie!</h3>
+                        <p>Ihre Reservierungsanfrage war erfolgreich. Wir haben eine Bestätigung an Ihre E-Mail gesendet.</p>
+                        <div class="success-summary">
+                            <p><strong>Name:</strong> <span id="summaryName"></span></p>
+                            <p><strong>Personen:</strong> <span id="summaryGuests"></span></p>
+                            <p><strong>Termin:</strong> <span id="summaryDate"></span> um <span id="summaryTime"></span> Uhr</p>
+                        </div>
+                        <button id="btnNewReservation" class="btn btn-secondary btn-block">Weitere Reservierung</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand">
+                    <a href="#" class="logo">
+                        <span class="logo-text">AVANTI</span>
+                        <span class="logo-subtext">RISTORANTE</span>
+                    </a>
+                    <p class="footer-tagline">Feine Kochkunst aus den sonnigsten Winkeln Italiens. Genuss pur in München.</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Navigation</h4>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#menu">Speisekarte</a></li>
+                        <li><a href="#galerie">Galerie</a></li>
+                        <li><a href="#reservieren">Reservieren</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Kontakt</h4>
+                    <p>Via d'Oro 42<br>80333 München</p>
+                    <p>Tel: +49 89 12345678<br>Email: ciao@ristorante-avanti.de</p>
+                </div>
+                <div class="footer-col">
+                    <h4>Social Media</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37zM17.5 6.5h.01"/></svg>
+                        </a>
+                        <a href="#" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                        </a>
+                        <a href="#" aria-label="TripAdvisor">
+                            <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Ristorante Avanti. Alle Rechte vorbehalten. | <a href="#">Impressum</a> | <a href="#">Datenschutz</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AI Chatbot Widget (Crucial requirement) -->
+    <div class="chat-widget" id="chatWidget">
+        <!-- Chat Trigger Button with Golden Pulse -->
+        <button class="chat-trigger pulsing" id="chatTrigger" aria-label="KI Assistent öffnen">
+            <span class="pulse-ring"></span>
+            <svg class="chat-icon-open" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+            </svg>
+            <svg class="chat-icon-close hidden" viewBox="0 0 24 24" width="24" height="24" stroke="currentColor" stroke-width="2" fill="none">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+            </svg>
+        </button>
+
+        <!-- Chat Window (Open by default per user requirement or toggled via pulse button) -->
+        <div class="chat-window" id="chatWindow">
+            <!-- Header -->
+            <div class="chat-header">
+                <div class="chat-header-info">
+                    <div class="assistant-avatar">A</div>
+                    <div>
+                        <h4>Avanti Digitaler Assistent</h4>
+                        <div class="assistant-status">
+                            <span class="status-dot"></span>
+                            <span>Online • Hilft sofort</span>
+                        </div>
+                    </div>
+                </div>
+                <button class="btn-close-chat" id="btnCloseChat" aria-label="Chat schließen">
+                    <svg viewBox="0 0 24 24" width="18" height="18" stroke="currentColor" stroke-width="2" fill="none">
+                        <line x1="18" y1="6" x2="6" y2="18"/>
+                        <line x1="6" y1="6" x2="18" y2="18"/>
+                    </svg>
+                </button>
+            </div>
+
+            <!-- Message Area -->
+            <div class="chat-messages" id="chatMessages">
+                <!-- Welcome messages will be populated by JS -->
+            </div>
+
+            <!-- Quick suggestion chips -->
+            <div class="chat-suggestions" id="chatSuggestions">
+                <button class="chip" data-text="Einen Tisch reservieren">Tisch reservieren 📅</button>
+                <button class="chip" data-text="Was sind die Öffnungszeiten?">Öffnungszeiten 🕒</button>
+                <button class="chip" data-text="Welche vegetarischen Gerichte habt ihr?">Vegetarische Speisen 🌱</button>
+                <button class="chip" data-text="Wo finde ich das Restaurant?">Adresse & Anfahrt 📍</button>
+            </div>
+
+            <!-- Input area -->
+            <form class="chat-input-area" id="chatInputArea">
+                <input type="text" id="chatInput" placeholder="Schreibe eine Nachricht..." required autocomplete="off">
+                <button type="submit" class="btn-send-message" id="btnSendMessage" aria-label="Senden">
+                    <svg viewBox="0 0 24 24" width="20" height="20" stroke="currentColor" stroke-width="2" fill="none">
+                        <line x1="22" y1="2" x2="11" y2="13"/>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                    </svg>
+                </button>
+            </form>
+        </div>
+    </div>
+
+    <!-- JavaScript Application Layer -->
+    <script src="app.js"></script>
+</body>
+</html>
